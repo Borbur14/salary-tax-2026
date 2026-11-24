@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Salary tax in 20 countries, 2026"
+message: "If you use this dataset, please cite it."
+type: dataset
+authors:
+  - family-names: Burguillos
+    given-names: Borja
+    orcid: "https://orcid.org/0009-0007-3531-7605"
+url: "https://borbur.net/topics/salary-tax-2026-20-countries/"
+repository-code: "https://github.com/Borbur14/salary-tax-2026"
+license: CC-BY-4.0
+date-released: 2026-11-24
+keywords: [salary, income tax, tax wedge, take-home pay, 2026, UAE, Spain]
