@@ -64,6 +64,17 @@ Burguillos, B. (2026). *Salary tax in 20 countries, 2026*. borbur.net. https://b
 
 CC BY 4.0: free to use, including commercially, with credit "Borja Burguillos, borbur.net" and a link.
 
+## Go deeper on borbur.net
+
+- [Take-home pay index 2026](https://borbur.net/topics/take-home-pay-index-2026/) · [Índice de sueldo neto 2026](https://borbur.net/es/temas/indice-sueldo-neto-2026/)
+- [Take-home pay by country calculator](https://borbur.net/tools/take-home-pay-by-country/) · [Sueldo neto por país](https://borbur.net/es/herramientas/sueldo-neto-por-pais/)
+- [Employer cost calculator, 17 countries](https://borbur.net/tools/employer-cost-calculator/) · [Coste de un empleado para la empresa](https://borbur.net/es/herramientas/coste-empleado-empresa/)
+- Employer cost head-to-heads: [Spain vs UAE](https://borbur.net/topics/spain-vs-uae-employer-cost/) · [UAE vs UK](https://borbur.net/topics/uae-vs-uk-employer-cost/) · [UAE vs Singapore](https://borbur.net/topics/uae-vs-singapore-employer-cost/) · [Spain vs Portugal](https://borbur.net/topics/spain-vs-portugal-employer-cost/) · [Germany vs Netherlands](https://borbur.net/topics/germany-vs-netherlands-employer-cost/) · [US vs Canada](https://borbur.net/topics/us-vs-canada-employer-cost/)
+- [Spain vs Dubai salary](https://borbur.net/topics/spain-vs-dubai-salary/) · [Spain net salary calculator](https://borbur.net/tools/spain-net-salary-calculator/) · [Beckham Law calculator](https://borbur.net/tools/beckham-law-calculator/)
+- [Relocation cost calculator](https://borbur.net/tools/relocation-cost-calculator/) · [Tax residency day counter](https://borbur.net/tools/tax-residency-day-counter/)
+- [UAE pay guide](https://borbur.net/topics/uae-pay/) · [UAE gratuity calculator](https://borbur.net/tools/uae-gratuity-calculator/)
+- API and MCP server for AI assistants: [borbur.net/developers](https://borbur.net/developers/)
+
 ## More open data and tools
 
 - [spain-pension-calculator](https://github.com/Borbur14/spain-pension-calculator): Spain retirement pension 2026
